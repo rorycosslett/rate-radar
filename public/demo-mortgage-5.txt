@@ -1,0 +1,39 @@
+MCAP FINANCIAL CORPORATION
+MORTGAGE COMMITMENT SUMMARY & ANNUAL STATEMENT
+Statement Period: 2025 Annual
+
+Borrower:       Amanda Lefebvre
+Co-Borrower:    (none)
+Property:       47 Rideau Terrace, Ottawa, ON K1M 0Z3
+Account No.:    MCAP-2023-33187
+
+─────────────────────────────────────────
+MORTGAGE DETAILS
+─────────────────────────────────────────
+Mortgage Type:              Split mortgage — 60% fixed / 40% variable
+Fixed Portion Balance:      $198,000.00 at 5.79% (3-year fixed, matures Sep 1, 2026)
+Variable Portion Balance:   $132,000.00 at Prime − 0.50% (currently 3.95%)
+Combined Outstanding:       $330,000.00
+Blended Monthly Payment:    $1,975.00
+Fixed Amortization:         20 years remaining
+Variable Amortization:      20 years remaining
+
+─────────────────────────────────────────
+SPLIT MORTGAGE TERMS
+─────────────────────────────────────────
+The fixed portion (60%) matures September 1, 2026 and must be renewed or repaid at maturity. The variable portion (40%) has no fixed maturity but is subject to the overall mortgage term.
+
+Important — Split Renewal Restriction: Both portions of this mortgage must be renewed simultaneously at maturity. You may not renew or transfer one portion independently of the other. A lender switch at renewal will require the discharge of both portions and full requalification. Legal and administrative costs are the responsibility of the borrower and are estimated at $1,200–$2,000.
+
+Early Repayment (Fixed Portion): Subject to the greater of 3 months' interest or IRD. IRD calculated on posted rates.
+
+Early Repayment (Variable Portion): Subject to 3 months' interest only (no IRD applies to variable rate mortgages under Canadian law).
+
+─────────────────────────────────────────
+CMHC INSURANCE
+─────────────────────────────────────────
+This mortgage is CMHC-insured (original LTV: 91%). CMHC insurance premiums of $14,175 were added to the original principal at origination. Switching to a new insured lender will not incur a new CMHC premium provided the amortization is not extended and the mortgage amount does not increase.
+
+MCAP Financial Corporation
+1-800-265-2624
+mortgages@mcap.example.ca

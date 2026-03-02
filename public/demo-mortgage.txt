@@ -1,0 +1,36 @@
+TD BANK MORTGAGE RENEWAL NOTICE
+Account Number: 1234-5678-9012
+Date: February 1, 2026
+
+Borrower: Alex Morgan
+Property: 415 Elm Street, Toronto, ON M5G 1Z3
+Estimated Property Value: $650,000
+
+Dear Mr. Morgan,
+
+Your mortgage term is approaching maturity. Please review the following details and contact us to discuss your renewal options.
+
+CURRENT MORTGAGE DETAILS:
+- Outstanding Balance: $480,000.00
+- Current Interest Rate: 5.14% per annum, fixed rate
+- Monthly Payment: $2,890.00
+- Term Maturity Date: August 1, 2026
+- Remaining Amortization: 22 years
+- Payment Frequency: Monthly
+
+IMPORTANT TERMS AND CONDITIONS:
+
+Section 4.2 — Bona Fide Sale Clause:
+This mortgage contains a bona fide sale clause. The borrower may only discharge this mortgage upon the bona fide sale of the property to an arm's-length third party. Early discharge for the purpose of refinancing with another lender or for any purpose other than a bona fide sale is not permitted during the term of this mortgage without the lender's written consent.
+
+Section 6.1 — Interest Rate Differential Penalty:
+In the event of early repayment or discharge, a prepayment charge will apply. The Interest Rate Differential (IRD) penalty will be calculated using the posted interest rate in effect at the time the mortgage was originated, minus our current posted rate for a term closest to the remaining term, multiplied by the outstanding principal balance and the time remaining on the mortgage term. Note that this calculation uses posted rates, not the discounted rate you received at origination.
+
+Section 7.3 — Prepayment Privileges:
+You may prepay up to 15% of the original principal amount once per calendar year without penalty. Prepayments in excess of this amount are subject to the greater of three months' interest or the IRD penalty described in Section 6.1.
+
+To discuss your renewal options, please contact your mortgage specialist at least 90 days before your maturity date to take advantage of our early renewal offers.
+
+TD Bank Mortgage Services
+1-800-555-0100
+mortgage@td.example.com

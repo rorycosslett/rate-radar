@@ -1,0 +1,44 @@
+RBC ROYAL BANK — MORTGAGE STATEMENT
+Statement Date: February 2026
+Account: 9876-5432-1011
+
+BORROWER: Sarah & James Thornton
+Property: 142 Maple Grove Crescent, Ottawa, ON K1A 0B1
+
+─────────────────────────────────────────
+MORTGAGE SUMMARY
+─────────────────────────────────────────
+Original Principal:         $620,000.00
+Outstanding Balance:        $587,400.00
+Current Interest Rate:      4.89% per annum, variable (Prime − 0.31%)
+Prime Rate (current):       4.45%
+Your Effective Rate:        4.14%
+Monthly Payment:            $3,210.00
+Payment Frequency:          Monthly (accelerated bi-weekly equivalent)
+Maturity Date:              March 15, 2027
+Remaining Amortization:     24 years, 6 months
+
+─────────────────────────────────────────
+RATE HISTORY (last 6 months)
+─────────────────────────────────────────
+Aug 2025:   Prime 4.95% → Your rate 4.64%
+Oct 2025:   Prime 4.70% → Your rate 4.39%
+Dec 2025:   Prime 4.45% → Your rate 4.14%
+
+─────────────────────────────────────────
+PREPAYMENT PRIVILEGES
+─────────────────────────────────────────
+Annual lump sum:    Up to 10% of original principal per calendar year
+Payment increase:   Up to 10% of current scheduled payment
+Prepayment charges: Three months' interest on the amount prepaid in excess of privilege
+
+─────────────────────────────────────────
+IMPORTANT NOTICES
+─────────────────────────────────────────
+Your variable rate mortgage automatically adjusts with changes to RBC's Prime Rate. There is no fixed term end for rate purposes; however, the mortgage matures on March 15, 2027, at which time full renewal or repayment is required.
+
+Collateral Charge Registration: Please note this mortgage is registered as a collateral charge under the Land Titles Act for 125% of the property value ($775,000). As a collateral charge, this mortgage cannot be transferred to another lender at maturity without a full discharge and re-registration, which may incur legal fees estimated at $800–$1,500. You will need to requalify under the current stress test with any new lender.
+
+RBC Royal Bank Mortgage Centre
+1-800-769-2511
+rbcmortgage@rbc.example.com

@@ -1,0 +1,49 @@
+FIRST NATIONAL FINANCIAL LP
+RESIDENTIAL MORTGAGE — ANNUAL STATEMENT
+For the period ending December 31, 2025
+
+Mortgagor(s):    Priya & David Okonkwo
+Property:        2291 Spruce Hill Road, Calgary, AB T2P 0A1
+Estimated Property Value: $1,100,000
+Mortgage Ref:    FNF-2021-88432-AB
+
+─────────────────────────────────────────
+ACCOUNT SUMMARY AS OF DEC 31, 2025
+─────────────────────────────────────────
+Original Mortgage Amount:       $895,000.00
+Balance as at Dec 31, 2025:    $841,200.00
+Interest Rate:                  2.19% per annum, 5-year fixed
+Monthly Payment:                $3,485.00
+Maturity Date:                  November 1, 2026
+Amortization at Origination:    30 years
+Remaining Amortization:         26 years
+Payments Made in 2025:          12 payments × $3,485 = $41,820
+
+Principal paid in 2025:         $8,940.00
+Interest paid in 2025:          $18,623.00
+Lump sum prepayments in 2025:   $15,000.00
+
+─────────────────────────────────────────
+PREPAYMENT ACTIVITY
+─────────────────────────────────────────
+Feb 14, 2025:   $15,000 lump sum prepayment applied
+Remaining 2025 privilege:       $74,500 (up to 10% of original principal = $89,500/yr)
+
+─────────────────────────────────────────
+IMPORTANT MORTGAGE CONDITIONS
+─────────────────────────────────────────
+This is a closed fixed-rate mortgage. Early repayment or discharge prior to maturity is subject to a prepayment charge calculated as the GREATER of:
+  (a) Three months' interest on the outstanding balance at your contract rate; or
+  (b) The Interest Rate Differential (IRD), defined as:
+      (Your contract rate of 2.19%) minus (First National's current posted rate for the term nearest to your remaining term), multiplied by the outstanding balance, multiplied by the fraction of the term remaining.
+
+Given current market rates significantly exceed your 2.19% contract rate, clause (a) — three months' interest — is likely the applicable penalty. Estimated current penalty: approximately $4,610 (3 months × 2.19% ÷ 12 × $841,200). Please contact us for a precise penalty calculation before taking any action.
+
+Notice of Transfer: This mortgage is held by First National Financial LP and is not transferable to another institution under a standard switch. Any transfer requires full discharge at the cost of the borrower and requalification under OSFI stress test guidelines.
+
+For renewal inquiries, contact your broker or First National directly no later than August 1, 2026.
+
+First National Financial LP
+Mortgage Servicing Department
+1-888-488-0794
+servicing@firstnational.example.ca
